@@ -82,6 +82,6 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          TAG="shell-v1.0.0"
-          gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" --title "Expo iOS Shell v1.0.0" --notes "Unsigned arm64 Expo SDK 58 shell with self-hosted expo-updates OTA"
+          TAG="shell-v2.0.0"
+          gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" --title "Expo iOS Shell v2.0.0" --notes "Unsigned arm64 Expo SDK 58 shell with SwiftUI (@expo/ui), Liquid Glass (expo-glass-effect), SF Symbols, expo-router, Reanimated 4, and self-hosted expo-updates OTA"
           gh release upload "$TAG" expo-ios-shell-unsigned.ipa --clobber
