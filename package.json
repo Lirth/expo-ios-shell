@@ -43,5 +43,8 @@
     "ios": "expo start --ios",
     "web": "expo start --web"
   },
+  "overrides": {
+    "react-dom": "19.3.0"
+  },
   "private": true
 }
