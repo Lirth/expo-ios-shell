@@ -1,0 +1,67 @@
+{
+  "expo": {
+    "name": "Expo Shell",
+    "slug": "expo-ios-shell",
+    "version": "1.0.0",
+    "runtimeVersion": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "updates": {
+      "enabled": true,
+      "url": "http://192.168.1.61:8090/api/manifest/default",
+      "checkAutomatically": "ON_LOAD",
+      "fallbackToCacheTimeout": 3000
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "dev.lirth.exposhell",
+      "infoPlist": {
+        "NSAppTransportSecurity": {
+          "NSAllowsArbitraryLoads": true
+        },
+        "NSLocalNetworkUsageDescription": "Connect to your local home server for OTA updates and tools",
+        "NSFaceIDUsageDescription": "Authenticate with Face ID / Touch ID",
+        "NSCameraUsageDescription": "Take photos inside the app",
+        "NSPhotoLibraryUsageDescription": "Choose photos from your library",
+        "NSPhotoLibraryAddUsageDescription": "Save photos to your library",
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-secure-store",
+      "expo-sharing",
+      [
+        "expo-local-authentication",
+        {
+          "faceIDPermission": "Authenticate with Face ID / Touch ID"
+        }
+      ],
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Take photos inside the app"
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Choose photos from your library"
+        }
+      ],
+      "expo-notifications"
+    ]
+  }
+}
